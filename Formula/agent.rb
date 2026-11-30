@@ -1,8 +1,8 @@
 class Agent < Formula
   desc "Small daemon that hosts many durable AI agents"
   homepage "https://github.com/lydakis/agent"
-  url "https://github.com/lydakis/agent/releases/download/v0.11.1/agent-0.11.1.tar.gz"
-  sha256 "8d9877b48857f1d953bb1bb41298b3aa9685b707e3929f5588850afc4019838b"
+  url "https://github.com/lydakis/agent/releases/download/v0.11.2/agent-0.11.2.tar.gz"
+  sha256 "6b2c4273b28baa88d64df3d750a8b7f2915d9d93587ccbda054773ecf287c0a8"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/lydakis/agent.git", branch: "main"
 
