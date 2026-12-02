@@ -2,8 +2,8 @@ class SonnyNightly < Formula
   desc "Nightly terminal coordinator with its matching agent daemon"
   homepage "https://github.com/lydakis/agent"
   url "https://github.com/lydakis/agent.git", branch: "main"
-  version "27.1"
-  # Generated from revision: "9c894afbf46ad551f7fea6c6c87dffff494977a1"
+  version "29.1"
+  # Generated from revision: "286bb94b90e0618054e2b5544f424f74288bcb1b"
   license any_of: ["MIT", "Apache-2.0"]
 
   livecheck do
