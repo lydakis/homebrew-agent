@@ -1,8 +1,8 @@
 class Sonny < Formula
   desc "Terminal coordinator for a daemon that hosts many durable AI agents"
   homepage "https://github.com/lydakis/agent"
-  url "https://github.com/lydakis/agent/releases/download/v0.12.15/agent-0.12.15.tar.gz"
-  sha256 "3fa14ea3b98cdea716541ac3800caa22a1c4949e0eebe9ef68364dae4bbab96e"
+  url "https://github.com/lydakis/agent/releases/download/v0.12.16/agent-0.12.16.tar.gz"
+  sha256 "a6654a1562296287107f54f9ad0f98b8c60e3e98a9621110d2d49566da7717a3"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/lydakis/agent.git", branch: "main"
 
