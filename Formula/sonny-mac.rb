@@ -1,8 +1,8 @@
 class SonnyMac < Formula
   desc "Native macOS workspace for Sonny leads and tasks"
   homepage "https://github.com/lydakis/agent"
-  url "https://github.com/lydakis/agent/releases/download/v0.12.16/agent-0.12.16.tar.gz"
-  sha256 "a6654a1562296287107f54f9ad0f98b8c60e3e98a9621110d2d49566da7717a3"
+  url "https://github.com/lydakis/agent/releases/download/v0.12.17/agent-0.12.17.tar.gz"
+  sha256 "f1f946c82fdc9fea66005d5cd42f347c3ed74f9060792cef3a24d4dd656a6106"
   license any_of: ["MIT", "Apache-2.0"]
 
   livecheck do
